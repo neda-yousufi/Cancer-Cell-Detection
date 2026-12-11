@@ -1,5 +1,5 @@
 Cancer Cell Detection (Image Processing Analysis)
-
+![Blood Smear Image](blood_smear.jpeg)
 Project Overview:
 This project uses Python and OpenCV to analyze microscopic images of blood smears. The goal is to detect and segment different types of blood cells based on their morphological features (shape, size, and circularity).
 
